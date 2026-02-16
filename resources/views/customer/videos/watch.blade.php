@@ -1,0 +1,5 @@
+<h1>{{ $video->title }}</h1>
+
+<p>{{ $video->description }}</p>
+
+<p>URL: {{ $video->video_url }}</p>
